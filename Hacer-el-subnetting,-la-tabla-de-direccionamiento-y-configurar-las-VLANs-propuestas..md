@@ -1,0 +1,5 @@
+Se realizo el subnetting ya que se nos habían propuesto unas redes y se tenían que dividir. La red SOHO se nos había propuesto que fuera la siguiente: 172.22.0.0/16, se subdividió en 4 redes ya que se tenían 4 VLANs, 2 que necesitaban 1022 usuarios (/22) y otras 2 que necesitaban 254 usuarios (/24). En la red que representaba la internet se hizo algo similar, se nos dio la dirección: 86.106.82.0/24, y se dividió en dos subredes para las conexiones entre routers (/30). Por último, se dividió la red de los Servidores: 185.190.97.0/23, se dividió en una red para los routers (/30) y otra para que se pudieran tener 10 usuarios (/28). 
+
+ 
+
+Una vez que ya se sabían cuales tenían que ser las direcciones de la VLANs en la red SOHO, se realizaron las configuraciones en los switches y el router “R_SOHO” con los comandos presentados en clase. 
