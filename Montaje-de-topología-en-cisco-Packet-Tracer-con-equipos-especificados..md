@@ -1,0 +1,3 @@
+En la primera parte del trabajo lo que se realizo fue añadir los dispositivos que se solicitaron en la guía en el documento de laboratorio, (el de cableado estructurado) se colocaron siguiendo la organización de la guía y se le colocaron los módulos WIC-2T a los routers para poder hacer las conexiones seriales. 
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHuux7LVDnoviOWCf3E3aRJ93VG2Zu22EiVA&s)
