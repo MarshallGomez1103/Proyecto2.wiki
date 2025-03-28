@@ -3,7 +3,8 @@ Este proceso se realizó 3 veces, una por cada red (SOHO, Internet, Servers), as
 # 
  
 
-Red SOHO: 
+### Red SOHO: 
+
 Guía de diseño estructurado: 
 
 * How many subnets do you need? 
