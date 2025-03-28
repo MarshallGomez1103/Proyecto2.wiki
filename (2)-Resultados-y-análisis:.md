@@ -1,4 +1,4 @@
-## 1.) Guía de diseño estructurado: 
+## 2.1.) Guía de diseño estructurado: 
 Este proceso se realizó 3 veces, una por cada red (SOHO, Internet, Servers), así que se mostrara el proceso de cada una de estas redes con la siguiente estructura: Guía de diseño estructurado, VLSM, tabla de subneteo y tabla de direccionamiento. 
 # 
  
