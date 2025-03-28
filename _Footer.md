@@ -1,3 +1,3 @@
 ## Presentado por:
 > [!TIP]
-> **Facundo Biondo, Juan Campuzano y Thomas Gomez.**
+> **Facundo Biondo, Juan Campuzano y Thomas Gomez. Grupo #5**
